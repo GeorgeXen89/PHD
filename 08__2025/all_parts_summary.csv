@@ -1,0 +1,6 @@
+STEP File,Volume (cm³),Surface Area (cm²),Num Faces,Num Edges,Length X (cm),Length Y (cm),Length Z (cm)
+mechanical_link.STEP,78.75,213.85,39,109,15.6,7.28,2.0
+mechanical_part.STEP,241.11,466.33,29,80,11.29,14.75,3.0
+piston_head.STEP,380.38,721.67,125,390,9.8,8.6,9.8
+spur_gear.STEP,44.71,156.05,90,258,6.0,6.0,3.0
+TEST_TUBE_HOLDER.STEP,28.73,96.18,101,283,10.29,2.04,4.68
